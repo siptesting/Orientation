@@ -1,3 +1,10 @@
+Code Explanation (Explanation in Indonesian, upon request):
+Import csv: Imports the csv module to handle CSV files.
+Data property: Lists sample properties with addresses and orientations (fictional, can be replaced with real data).
+Generate_orientation_csv function: Creates a CSV file with "Address" and "Orientation" headers, then writes the data row by row.
+Function call: Measures the function to generate the orientation_output.csv file.
+Output: A CSV file will be created in the same directory as the script, with one row per property.
+
 import csv
 
 # Sample data: List of dictionaries with address and orientation
